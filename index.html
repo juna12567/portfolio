@@ -1,218 +1,237 @@
+<!doctype html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <title>
-   PORTOFOLIO
-  </title>
-  <script src="https://cdn.tailwindcss.com">
-  </script>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
-  <style>
-   body {
-      font-family: 'Poppins', sans-serif;
-    }
-    .transition-transform {
-      transition: transform 0.3s ease;
-    }
-    .hover-scale:hover {
-      transform: scale(1.05);
-    }
-  </style>
- </head>
- <body class="bg-gray-50 text-gray-900">
-  <!-- Hero Section -->
-  <header class="min-h-screen flex flex-col justify-center items-center bg-gradient-to-r from-indigo-700 via-purple-700 to-pink-600 text-white px-6 text-center">
-   <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight mb-4 drop-shadow-lg">
-    PORTFOLIO
-   </h1>
-   <p class="text-xl sm:text-2xl max-w-3xl font-semibold drop-shadow-md">
-    Crafting Digital Stories with Innovation, Precision, and Passion
-   </p>
-  </header>
-  <!-- Featured Projects Section -->
-  <section class="py-16 px-6 max-w-7xl mx-auto">
-   <h2 class="text-4xl font-bold text-center mb-12 tracking-wide text-gray-800">
-    Featured Projects
-   </h2>
-   <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
-
-  <!-- Instagram Reels: Juara 3 Short Movie STikes -->
-  <article onclick="openReels('https://www.instagram.com/reel/DJoEdXIOJCS/')" class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform cursor-pointer">
-    <img src="FILM1.jpg" class="w-full h-48 object-cover" alt="Screenshot video film" />
-    <div class="p-6">
-      <h3 class="text-xl font-semibold mb-2 text-indigo-700">Sentuhan Terakhir</h3>
-      <p class="text-gray-700">Juara 3 Short Movie STikes</p>
-    </div>
-  </article>
-
-  <!-- Google Drive File: Amerop Business Academy -->
-  <article onclick="openModal('https://drive.google.com/file/d/1oXBorGuPazvIJZm8RSLo3fxlPzeVD2fK/preview')" class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform cursor-pointer">
-    <img src="Arjuna Putra Yandi.png" class="w-full h-48 object-cover" alt="Motion graphic thumbnail" />
-    <div class="p-6">
-      <h3 class="text-xl font-semibold mb-2 text-indigo-700">Amerop Business Academy 2025</h3>
-      <p class="text-gray-700">Lolos Proposal Tahap Awal</p>
-    </div>
-  </article>
-
-  <!-- YouTube: Restart -->
-  <article onclick="openModal('https://www.youtube.com/embed/WDpl4NYPJdg')" class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform cursor-pointer">
-    <img src="film2.jpg" class="w-full h-48 object-cover" alt="Modern responsive website screenshot" />
-    <div class="p-6">
-      <h3 class="text-xl font-semibold mb-2 text-indigo-700">Restart</h3>
-      <p class="text-gray-700">10 Besar Short Movie SIC 2025</p>
-    </div>
-  </article>
-
-  <!-- Instagram Reels: Ramadhan -->
-  <article onclick="openReels('https://www.instagram.com/reel/DHOcW-xSWrl/')" class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform cursor-pointer">
-    <img src="Thumbnail Film.jpg" class="w-full h-48 object-cover" alt="Editing timeline thumbnail" />
-    <div class="p-6">
-      <h3 class="text-xl font-semibold mb-2 text-indigo-700">Jika ini adalah ramadhan terakhirku</h3>
-      <p class="text-gray-700">10 Besar Short Movie CozyKos.id 2025</p>
-    </div>
-  </article>
-
-  <!-- Google Drive Folder: Fotografer -->
-  <article onclick="window.open('https://drive.google.com/drive/folders/1BrvZaJFWQV-RTFZGapq4-OvBbButViw0', '_blank')" class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform cursor-pointer">
-    <img src="foto.jpg" class="w-full h-48 object-cover" alt="Fotografi thumbnail" />
-    <div class="p-6">
-      <h3 class="text-xl font-semibold mb-2 text-indigo-700">Fotografer</h3>
-      <p class="text-gray-700">Acara Khitanan</p>
-    </div>
-  </article>
-
-  <!-- Google Drive File: Samsung -->
-  <article onclick="openModal('https://drive.google.com/file/d/1pvBbYjsgBQcqrTMjBuvoMjf3WSYhMPgQ/preview')" class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform cursor-pointer">
-    <img src="sertif.png" class="w-full h-48 object-cover" alt="Sertifikat Samsung" />
-    <div class="p-6">
-      <h3 class="text-xl font-semibold mb-2 text-indigo-700">Samsung Innovation Campus</h3>
-      <p class="text-gray-700">Logic Test Samsung Innovation Campus Batch 6</p>
-    </div>
-  </article>
-
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arjuna Putra Yandi — Web Systems, Usability, 3D and Film</title>
+<meta name="description" content="Portfolio of Arjuna Putra Yandi: informatics student building web systems, evaluating usability, modelling 3D assets, and leading Pillars Production.">
+<meta property="og:title" content="Arjuna Putra Yandi — Systems in Frame">
+<meta property="og:description" content="I build web systems people can actually use — then I check whether they can.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/osce-farma.webp">
+<meta name="theme-color" content="#0e0d0c">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Arjuna Putra Yandi, home">APY<sup>®</sup></a>
+  <nav class="nav-desktop" aria-label="Primary">
+    <a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    <a class="btn btn-ghost btn-small" href="assets/Arjuna-Putra-Yandi-CV.pdf" download>Download CV <span aria-hidden="true">→</span></a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Menu <span aria-hidden="true">→</span></button>
+</header>
+<div class="mobile-nav" id="mobileNav" hidden>
+  <nav aria-label="Mobile">
+    <a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    <a href="assets/Arjuna-Putra-Yandi-CV.pdf" download>Download CV</a>
+  </nav>
+  <p class="mono">Web · Usability · 3D · Film</p>
 </div>
 
-<!-- Modal untuk YouTube dan Google Drive -->
-<div id="videoModal" class="fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center z-50 hidden">
-  <div class="bg-white rounded-lg overflow-hidden w-full max-w-3xl relative">
-    <button onclick="closeModal()" class="absolute top-2 right-2 text-gray-700 hover:text-black text-xl font-bold z-10">&times;</button>
-    <div class="aspect-w-16 aspect-h-9">
-      <iframe id="videoFrame" class="w-full h-full" src="" frameborder="0" allowfullscreen></iframe>
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-name">
+  <div class="film-strip" aria-hidden="true"></div>
+  <div class="hero-copy reveal">
+    <p class="eyebrow">Informatics student · Depok, Indonesia · Open to internships and freelance</p>
+    <h1 id="hero-name">Arjuna<br><em>Putra Yandi</em></h1>
+    <p class="headline">I build web systems people can actually use — then I check whether they can.</p>
+    <p class="lede">Web development and usability evaluation from an IT internship at PT Aerofood ACS, 3D assets for a pharmacy OSCE simulation, and short films as Founder and CEO of Pillars Production.</p>
+    <div class="cta-row">
+      <a class="btn btn-amber" href="#work">View My Work <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="assets/Arjuna-Putra-Yandi-CV.pdf" download>Download CV <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="#contact">Contact Me <span aria-hidden="true">→</span></a>
     </div>
   </div>
-</div>
+  <figure class="exhibit reveal" aria-labelledby="exhibit-title">
+    <figcaption class="eyebrow" id="exhibit-title">Exhibit 01 — Interactive 3D</figcaption>
+    <div class="stage" id="stage">
+      <div class="poster" id="poster" aria-hidden="true"><span>A</span><span class="amber">P</span><span class="rust">Y</span><i></i></div>
+      <canvas id="sculpture" tabindex="0" role="img" aria-label="APY Gate Sculpture. Drag horizontally or use left and right arrow keys to rotate."></canvas>
+    </div>
+    <p class="exhibit-name">APY Gate Sculpture — drag to rotate · scroll moves camera</p>
+    <p class="exhibit-note" id="glNote">Interactive WebGL sculpture. Drag horizontally, use arrow keys, or reset the view.</p>
+    <div class="exhibit-tools">
+      <span class="mono" id="timecode">00:00:00:00</span>
+      <button class="text-btn" id="resetView" type="button">Reset view</button>
+    </div>
+  </figure>
+  <p class="scroll-cue mono">Scroll — Selected works ↓</p>
+</section>
 
-<!-- Modal untuk Instagram Reels -->
-<div id="reelsModal" class="fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center z-50 hidden">
-  <div class="bg-white rounded-lg p-6 max-w-md text-center relative">
-    <button onclick="closeReels()" class="absolute top-2 right-2 text-gray-700 hover:text-black text-xl font-bold">&times;</button>
-    <h2 class="text-xl font-semibold mb-4">Tonton Video di Instagram</h2>
-    <p class="mb-4 text-gray-600">Klik tombol di bawah untuk membuka Reels:</p>
-    <a id="reelsLink" href="#" target="_blank" class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 transition">Buka di Instagram</a>
+<section class="proof" aria-label="Selected proof">
+  <div><p class="eyebrow">IT Intern</p><strong>PT Aerofood ACS · 2025</strong></div>
+  <div><p class="eyebrow">Founder and CEO</p><strong>Pillars Production</strong></div>
+  <div><p class="eyebrow">3D Assets</p><strong>OSCE Farma simulation</strong></div>
+  <div><p class="eyebrow">National Awards</p><strong>Short film · 2025–2026</strong></div>
+</section>
+
+<section class="section" id="about" aria-labelledby="about-title">
+  <p class="eyebrow">01 — About</p>
+  <h2 id="about-title">One person,<br>three production floors.</h2>
+  <div class="about-grid">
+    <div class="monogram-panel" role="img" aria-label="APY monogram panel for Arjuna Putra Yandi">
+      <span class="mono-panel">APY</span><i></i>
+      <p class="mono">Arjuna Putra Yandi — Jakarta Global University</p>
+    </div>
+    <div class="about-copy">
+      <p>I am a seventh-semester Informatics student at Jakarta Global University. My strongest work sits where a system meets its user: building a meeting and Zoom booking application during my IT internship, then turning that same system into a usability and user-experience thesis.</p>
+      <p>Outside the browser I model 3D rooms and assets for a pharmacy OSCE simulation, and I lead Pillars Production, a short-film production house. Leading a student arts and sports association and serving in HIMATIF taught me the unglamorous part of creative work: schedules, people, and finishing.</p>
+      <dl class="facts">
+        <div><dt>Based in</dt><dd>Depok, Indonesia</dd></div>
+        <div><dt>Studying</dt><dd>Informatics, 2023–2027</dd></div>
+        <div><dt>Focus</dt><dd>Web · Usability · 3D · Film</dd></div>
+      </dl>
+    </div>
   </div>
-</div>
+</section>
 
-<!-- Script -->
-<script>
-  function openModal(videoUrl) {
-    const refreshedUrl = videoUrl + "?autoplay=1&ts=" + new Date().getTime();
-    document.getElementById('videoFrame').src = refreshedUrl;
-    document.getElementById('videoModal').classList.remove('hidden');
-  }
+<section class="section" id="experience" aria-labelledby="exp-title">
+  <p class="eyebrow">02 — Experience</p>
+  <h2 id="exp-title">Experience, credited properly.</h2>
+  <ol class="exp-list">
+    <li><span class="mono">2025 — Present</span><div><h3>Founder and CEO</h3><p class="org">Pillars Production · Depok</p></div><p>Lead a short-film production house with four co-founders. Six short movies listed on the studio site, including award-winning Sentuhan Terakhir and Akses Tak Terbatas.</p></li>
+    <li><span class="mono">Sep — Nov 2025</span><div><h3>IT Intern — Web Developer and IT Support</h3><p class="org">PT Aerofood ACS (Garuda Indonesia Group)</p></div><p>Designed and built Zoom Booking for meeting rooms and Zoom/Breakout Rooms: conflict checks, booking list, admin panel, history. Black-box tested for internal use. Daily IT support across devices, VPN, printers and LAN. Assessed very good in Web Developer and Supporting.</p></li>
+    <li><span class="mono">2024 — 2025</span><div><h3>Chairperson (Ketua Umum)</h3><p class="org">UKM Art and Sport Association, Jakarta Global University</p></div><p>Led the student arts and sports association for one full term, coordinating programmes and member activities.</p></li>
+    <li><span class="mono">2023 — 2024</span><div><h3>Information and Communication Dept. Member</h3><p class="org">HIMATIF, Jakarta Global University</p></div><p>Contributed to information and communication work for the Informatics student association.</p></li>
+    <li><span class="mono">Sep 2024</span><div><h3>Committee Member</h3><p class="org">PBAK 2024, Jakarta Global University</p></div><p>Volunteering — new-student orientation committee.</p></li>
+  </ol>
+</section>
 
-  function closeModal() {
-    document.getElementById('videoFrame').src = "";
-    document.getElementById('videoModal').classList.add('hidden');
-  }
+<section class="section" id="work" aria-labelledby="work-title">
+  <p class="eyebrow">03 — Selected Works</p>
+  <div class="section-head"><h2 id="work-title">Selected works,<br>indexed like shots.</h2><p>Role, year and proof before the click. Team work is credited as team work.</p></div>
+  <div class="works">
+    <article class="work">
+      <span class="mono idx">01</span>
+      <img src="assets/img/zoom-booking.webp" alt="Illustrative booking interface crop for the Zoom Booking system" width="840" height="640">
+      <div><p class="eyebrow">Web Application · 2025</p><h3><button class="work-open" data-project="zoom">Zoom Booking</button></h3><p class="role">Designed and built as IT intern</p><p>Meeting-room and Zoom/Breakout booking with schedule-conflict checks, admin panel and history. Now the object of a usability thesis.</p><p class="tools mono">JavaScript · Web app · Black-box testing</p></div>
+      <span class="arrow" aria-hidden="true">→</span>
+    </article>
+    <article class="work">
+      <span class="mono idx">02</span>
+      <img src="assets/img/osce-farma.webp" alt="3D preview of an OSCE pharmacy dispensing and counselling station room" width="1200" height="675">
+      <div><p class="eyebrow">3D Design · 2026 — Now</p><h3><button class="work-open" data-project="osce">OSCE Farma 3D</button></h3><p class="role">UI team — 3D assets and rooms</p><p>GLB assets and station rooms for a pharmacy OSCE simulation, built for precision, readable materials and low-poly performance.</p><p class="tools mono">Blender · GLB/glTF · Precision QA</p></div>
+      <span class="arrow" aria-hidden="true">→</span>
+    </article>
+    <article class="work">
+      <span class="mono idx">03</span>
+      <div class="diagram" aria-hidden="true"><strong>Heuristic checklist</strong><span>Visibility of system status</span><span>Error prevention</span><span>Recognition over recall</span><span>Findings prioritised</span></div>
+      <div><p class="eyebrow">UI/UX Design · 2026</p><h3><button class="work-open" data-project="edlink">Edlink Heuristic Evaluation</button></h3><p class="role">Team coursework — evaluator</p><p>Heuristic evaluation of a Figma learning-app prototype, with usability findings prioritised for redesign.</p><p class="tools mono">Figma · Heuristic evaluation · Prototyping</p></div>
+      <span class="arrow" aria-hidden="true">→</span>
+    </article>
+    <article class="work">
+      <span class="mono idx">04</span>
+      <img src="assets/img/pillars-jejak.webp" alt="Poster for JEJAK, a film by Pillars Production" width="1200" height="493">
+      <div><p class="eyebrow">Short Movie · 2025 — Now</p><h3><button class="work-open" data-project="pillars">Pillars Production Films</button></h3><p class="role">Founder and CEO</p><p>Six short movies including Sentuhan Terakhir and Akses Tak Terbatas. Production leadership across creative, schedule and delivery.</p><p class="tools mono">Direction of production · Video editing</p></div>
+      <span class="arrow" aria-hidden="true">→</span>
+    </article>
+    <article class="work">
+      <span class="mono idx">05</span>
+      <div class="diagram" aria-hidden="true"><strong>Proposal index</strong><span>Business plan</span><span>Initial stage — shortlisted</span><span>Motion presentation</span></div>
+      <div><p class="eyebrow">Business / Motion · 2025</p><h3><button class="work-open" data-project="amerop">Amerop Business Academy</button></h3><p class="role">Proposal shortlisted</p><p>Business proposal passed the initial stage at Amerop Business Academy; presented with motion-graphic material.</p><p class="tools mono">Business plan · Motion graphics</p></div>
+      <span class="arrow" aria-hidden="true">→</span>
+    </article>
+  </div>
+  <p class="archive">Archive: Restart · Bukan Candaan · Normalize? · Satu Ketikan · Jika Ini Ramadhan Terakhirku — full filmography on the Pillars Production site.</p>
+</section>
 
-  function openReels(link) {
-    document.getElementById('reelsLink').href = link;
-    document.getElementById('reelsModal').classList.remove('hidden');
-  }
+<section class="section" id="skills" aria-labelledby="skills-title">
+  <p class="eyebrow">04 — Skills and Tools</p>
+  <h2 id="skills-title">Skills, shown with their evidence.</h2>
+  <p class="section-note">No percentage bars. Each group names where the skill was used.</p>
+  <div class="skills">
+    <article><span class="mono">01</span><h3>Web Development</h3><p class="skill-line">JavaScript · HTML · CSS · Python</p><p>Zoom Booking, portfolio site, Dicoding Python.</p></article>
+    <article><span class="mono">02</span><h3>Usability and UX</h3><p class="skill-line">Usability testing · Heuristic evaluation · Figma · Prototyping</p><p>Thesis instruments SUS/UEQ, Edlink evaluation.</p></article>
+    <article><span class="mono">03</span><h3>3D and Visual</h3><p class="skill-line">3D modeling · Blender · GLB/glTF · Data visualization</p><p>OSCE Farma assets, Dicoding data visualization.</p></article>
+    <article><span class="mono">04</span><h3>Film and Production</h3><p class="skill-line">Video editing · Production leadership · Motion graphics</p><p>Pillars Production, award-winning shorts.</p></article>
+    <article><span class="mono">05</span><h3>IT Support</h3><p class="skill-line">Troubleshooting · VPN and printer setup · LAN · Inventory</p><p>Aerofood IT internship.</p></article>
+    <article><span class="mono">06</span><h3>Leadership</h3><p class="skill-line">Organisation leadership · Committee work</p><p>ASA chairperson, HIMATIF, PBAK.</p></article>
+  </div>
+</section>
 
-  function closeReels() {
-    document.getElementById('reelsModal').classList.add('hidden');
-    document.getElementById('reelsLink').href = "#";
-  }
-</script>
-
-  <!-- Personal Profile Section -->
-  <section class="bg-white py-16 px-6 max-w-5xl mx-auto rounded-lg shadow-lg mb-16">
-   <div class="flex flex-col md:flex-row items-center md:items-start gap-10">
-    <img alt="Portrait of the IT production house founder wearing smart casual clothing with a clean studio background" class="rounded-full w-48 h-48 object-cover flex-shrink-0" height="300" loading="lazy" src="juna.jpg" width="300"/>
-    <div class="flex-1">
-     <h2 class="text-4xl font-bold text-indigo-700 mb-4">
-      Arjuna Putra Yandi
-     </h2>
-     <p class="text-gray-700 mb-6 leading-relaxed text-lg">
-      Mahasiswa Teknik Informatika berprestasi dengan pengalaman kepemimpinan yang kuat (Ketua UKM, EO,
-Pelaksana acara), keahlian pengembangan web, dan kemampuan kreatif (juara lomba film pendek). Berdedikasi
-untuk menggabungkan keterampilan teknis dan interpersonal dalam peran yang menantang.
-
-     </p>
-     <h3 class="text-2xl font-semibold text-gray-800 mb-3">
-      Skills
-     </h3>
-     <ul class="flex flex-wrap gap-3 mb-8">
-      <li class="bg-indigo-100 text-indigo-800 px-4 py-2 rounded-full font-semibold text-sm shadow-sm">
-       Video Editing
-      </li>
-      <li class="bg-indigo-100 text-indigo-800 px-4 py-2 rounded-full font-semibold text-sm shadow-sm">
-       Motion Graphics
-      </li>
-      <li class="bg-indigo-100 text-indigo-800 px-4 py-2 rounded-full font-semibold text-sm shadow-sm">
-       Web Development
-      </li>
-      <li class="bg-indigo-100 text-indigo-800 px-4 py-2 rounded-full font-semibold text-sm shadow-sm">
-       Color Grading
-      </li>
-      <li class="bg-indigo-100 text-indigo-800 px-4 py-2 rounded-full font-semibold text-sm shadow-sm">
-       Animation
-      </li>
-      <li class="bg-indigo-100 text-indigo-800 px-4 py-2 rounded-full font-semibold text-sm shadow-sm">
-       UX/UI Design
-      </li>
-     </ul>
-     <a aria-label="Download Alex Morgan's resume" class="inline-block bg-indigo-700 text-white font-semibold px-6 py-3 rounded-lg shadow-md hover:bg-indigo-800 transition-colors" download="PixelForge_Resume_AlexMorgan.pdf" href="first resume.pdf">
-      Download Resume
-     </a>
+<section class="section" id="achievements" aria-labelledby="ach-title">
+  <p class="eyebrow">05 — Achievements and Certifications</p>
+  <h2 id="ach-title">Proof, kept on record.</h2>
+  <div class="proof-grid">
+    <div>
+      <h3 class="proof-head">Honors and Awards — 7</h3>
+      <ul class="honors">
+        <li><div><strong>Winner — Short Movie Competition</strong><span>STIKES · Sentuhan Terakhir</span></div><time>2025</time></li>
+        <li><div><strong>3rd Place — National Educational Video</strong><span>FKIP Univ. Veteran Bangun Nusantara · Akses Tak Terbatas</span></div><time>2026</time></li>
+        <li><div><strong>Top 10 — Short Movie SIC</strong><span>Samsung Innovation Campus · Restart</span></div><time>2025</time></li>
+        <li><div><strong>Top 10 — Short Movie CozyKos.id</strong><span>Jika Ini Ramadhan Terakhirku</span></div><time>2025</time></li>
+        <li><div><strong>Proposal Shortlisted, Initial Stage</strong><span>Amerop Business Academy</span></div><time>2025</time></li>
+        <li><div><strong>Participant — Short Video Competition</strong><span>Ditjen Dikti, National Education Day</span></div><time>2026</time></li>
+        <li><div><strong>Participant — Basketball, TSAC</strong><span>BEM Universitas Tarumanagara</span></div><time>2024</time></li>
+      </ul>
     </div>
-   </div>
-  </section>
-  <!-- Contact Section -->
-  <section class="bg-indigo-700 py-16 px-6 text-white">
-   <div class="max-w-4xl mx-auto">
-    <h2 class="text-4xl font-bold mb-10 text-center tracking-wide">
-     Get in Touch
-    </h2>
-    <div class="max-w-3xl mx-auto text-center">
-  <p class="mb-4 text-lg font-semibold">Hubungi Saya Melalui WhatsApp</p>
-  <a href="https://wa.me/6285774066355" target="_blank" rel="noopener noreferrer"
-     class="inline-block bg-green-500 hover:bg-green-600 transition-colors text-white font-bold py-3 px-6 rounded-md shadow-lg">
-    Chat di WhatsApp
-  </a>
-</div>
-
-    <div class="mt-12 flex justify-center space-x-8 text-2xl">
-     <a aria-label="LinkedIn" class="hover:text-pink-400 transition-colors" href="https://www.linkedin.com/in/arjuna-putra-yandi-38a85b375" rel="noopener noreferrer" target="_blank">
-      <i class="fab fa-linkedin">
-      </i>
-     </a>
-     <a aria-label="GitHub" class="hover:text-pink-400 transition-colors" href="https://github.com/juna12567" rel="noopener noreferrer" target="_blank">
-      <i class="fab fa-github-square">
-      </i>
-     </a>
-     <a aria-label="Instagram" class="hover:text-pink-400 transition-colors" href="https://www.instagram.com/jumekxz" rel="noopener noreferrer" target="_blank">
-      <i class="fab fa-instagram-square">
-      </i>
-     </a>
+    <div>
+      <h3 class="proof-head">Licenses and Certifications — 5</h3>
+      <div class="certs">
+        <button class="cert" data-cert="Memulai Pemrograman dengan Python — Dicoding Indonesia, valid to November 2027."><strong>Memulai Pemrograman dengan Python</strong><span>Dicoding Indonesia · valid to Nov 2027</span><i aria-hidden="true">→</i></button>
+        <button class="cert" data-cert="Belajar Dasar Visualisasi Data — Dicoding Indonesia, valid to November 2027."><strong>Belajar Dasar Visualisasi Data</strong><span>Dicoding Indonesia · valid to Nov 2027</span><i aria-hidden="true">→</i></button>
+        <button class="cert" data-cert="Logic Test Participation, Samsung Innovation Campus Batch 6 — Hacktiv8 Indonesia, December 2024. Participation record, not a professional certification."><strong>Logic Test Participation — SIC Batch 6</strong><span>Hacktiv8 Indonesia · Dec 2024</span><i aria-hidden="true">→</i></button>
+        <button class="cert" data-cert="Amerop Business Plan Competition — PPIDK AMEROP, June 2025."><strong>Amerop Business Plan Competition</strong><span>PPIDK AMEROP · Jun 2025</span><i aria-hidden="true">→</i></button>
+        <button class="cert" data-cert="Student Leadership Seminar — Jakarta Global University."><strong>Student Leadership Seminar</strong><span>Jakarta Global University</span><i aria-hidden="true">→</i></button>
+      </div>
+      <p class="cert-note">Certificate detail opens a safe summary — signatures, QR codes and personal numbers are never shown.</p>
     </div>
-   </div>
-  </section>
-  <footer class="bg-gray-100 py-6 text-center text-gray-600 font-medium">
-   © 2025 Thanks for visiting! Created by Arjuna Putra Yandi.
-  </footer>
- </body>
+  </div>
+</section>
+
+<section class="storyboard" aria-labelledby="gate-title">
+  <p class="eyebrow">The Exhibit — Interaction storyboard</p>
+  <h2 id="gate-title">APY Gate Sculpture</h2>
+  <div class="boards">
+    <article><span class="board-apy">APY</span><i></i><h3 class="mono">01 — Rest</h3><p>Poster frame, front credit angle. Name and CTA already readable without WebGL.</p></article>
+    <article><span class="board-apy">APY</span><i></i><h3 class="mono">02 — Drag / Touch</h3><p>Rotate within limits. Amber playhead edge catches light; label stays in the DOM.</p></article>
+    <article><span class="board-apy">APY</span><i></i><h3 class="mono">03 — Scroll</h3><p>Camera eases to a side profile as Selected Works enters; timecode advances.</p></article>
+    <article><span class="board-apy">APY</span><i></i><h3 class="mono">04 — Fallback</h3><p>No WebGL or reduced motion: static poster, same information, zero layout shift.</p></article>
+  </div>
+</section>
+
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+  <p class="eyebrow">06 — Contact</p>
+  <div class="contact-grid">
+    <div>
+      <h2 id="contact-title">Have a role, a project,<br>or a film to make?</h2>
+      <div class="cta-row">
+        <a class="btn btn-amber" href="https://www.linkedin.com/in/arjuna-putra-yandi-38a85b375/" target="_blank" rel="noopener">Message on LinkedIn <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="assets/Arjuna-Putra-Yandi-CV.pdf" download>Download CV <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <ul class="contact-links">
+      <li><span class="mono">LinkedIn</span><a href="https://www.linkedin.com/in/arjuna-putra-yandi-38a85b375/" target="_blank" rel="noopener">in/arjuna-putra-yandi-38a85b375 <span aria-hidden="true">→</span></a></li>
+      <li><span class="mono">GitHub</span><a href="https://github.com/juna12567" target="_blank" rel="noopener">github.com/juna12567 <span aria-hidden="true">→</span></a></li>
+      <li><span class="mono">Instagram</span><a href="https://www.instagram.com/junavyy/" target="_blank" rel="noopener">@junavyy <span aria-hidden="true">→</span></a></li>
+      <li><span class="mono">Pillars</span><a href="https://www.instagram.com/pillars.production/" target="_blank" rel="noopener">@pillars.production <span aria-hidden="true">→</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="brand" href="#top">APY<sup>®</sup></a>
+  <p>© 2026 Arjuna Putra Yandi · Depok, Indonesia</p>
+  <p class="mono">Web · Usability · 3D · Film</p>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<dialog id="detailDialog" aria-labelledby="detailTitle">
+  <button class="dialog-close" id="dialogClose" aria-label="Close detail">Close ×</button>
+  <p class="eyebrow" id="detailMeta"></p>
+  <h2 id="detailTitle"></h2>
+  <p class="role" id="detailRole"></p>
+  <div id="detailBody"></div>
+  <p class="tools mono" id="detailTools"></p>
+  <p id="detailLinks"></p>
+</dialog>
+
+<script src="assets/sculpture.js" defer></script>
+<script src="assets/main.js" defer></script>
+</body>
 </html>
