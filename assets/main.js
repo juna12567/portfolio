@@ -57,10 +57,10 @@ document.querySelectorAll(".work-open").forEach(btn=>{
 document.querySelectorAll(".cert").forEach(btn=>{
   btn.addEventListener("click",()=>{
     openDialog(()=>{
-      document.getElementById("detailMeta").textContent="Certificate — safe summary";
+      document.getElementById("detailMeta").textContent="Certificate";
       document.getElementById("detailTitle").textContent=btn.querySelector("strong").textContent;
       document.getElementById("detailRole").textContent=btn.querySelector("span").textContent;
-      document.getElementById("detailBody").innerHTML="<p>"+btn.dataset.cert+"</p><p>Signatures, QR codes and personal numbers are not published.</p>";
+      document.getElementById("detailBody").innerHTML="<p>"+btn.dataset.cert+"</p>";
       document.getElementById("detailTools").textContent="";
       document.getElementById("detailLinks").innerHTML="";
     });
