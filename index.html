@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arjuna Putra Yandi — Web Systems, Usability, 3D and Film</title>
+<title>Arjuna Putra Yandi — Web Developer and Usability Evaluator</title>
 <meta name="description" content="Portfolio of Arjuna Putra Yandi: informatics student building web systems, evaluating usability, modelling 3D assets, and leading Pillars Production.">
-<meta property="og:title" content="Arjuna Putra Yandi — Systems in Frame">
-<meta property="og:description" content="I build web systems people can actually use — then I check whether they can.">
+<meta property="og:title" content="Arjuna Putra Yandi — Portfolio">
+<meta property="og:description" content="Web developer and usability evaluator. Selected projects across web development, usability, 3D and film.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/img/osce-farma.webp">
-<meta name="theme-color" content="#0e0d0c">
+<meta name="theme-color" content="#faf9f6">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/styles.css">
@@ -17,145 +17,153 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="brand" href="#top" aria-label="Arjuna Putra Yandi, home">APY<sup>®</sup></a>
+  <a class="brand" href="#top">Arjuna Putra Yandi</a>
   <nav class="nav-desktop" aria-label="Primary">
-    <a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
-    <a class="btn btn-ghost btn-small" href="assets/Arjuna-Putra-Yandi-CV.pdf" download>Download CV <span aria-hidden="true">→</span></a>
+    <a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    <a class="btn btn-outline btn-small" href="assets/Arjuna-Putra-Yandi-CV.pdf" download>Download CV</a>
   </nav>
-  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Menu <span aria-hidden="true">→</span></button>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Menu</button>
 </header>
 <div class="mobile-nav" id="mobileNav" hidden>
   <nav aria-label="Mobile">
-    <a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    <a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
     <a href="assets/Arjuna-Putra-Yandi-CV.pdf" download>Download CV</a>
   </nav>
-  <p class="mono">Web · Usability · 3D · Film</p>
 </div>
 
 <main id="main">
-<section class="hero" id="top" aria-labelledby="hero-name">
-  <div class="film-strip" aria-hidden="true"></div>
-  <div class="hero-copy reveal">
-    <p class="eyebrow">Informatics student · Depok, Indonesia · Open to internships and freelance</p>
-    <h1 id="hero-name">Arjuna<br><em>Putra Yandi</em></h1>
-    <p class="headline">I build web systems people can actually use — then I check whether they can.</p>
-    <p class="lede">Web development and usability evaluation from an IT internship at PT Aerofood ACS, 3D assets for a pharmacy OSCE simulation, and short films as Founder and CEO of Pillars Production.</p>
+<section class="hero wrap" id="top" aria-labelledby="hero-name">
+  <div class="hero-copy">
+    <p class="eyebrow">Informatics student · Depok, Indonesia</p>
+    <h1 id="hero-name">Arjuna Putra Yandi</h1>
+    <p class="role-line">Web developer and usability evaluator</p>
+    <p class="lede">I build web systems, then test whether people can actually use them. Recent work: a Zoom booking system at PT Aerofood ACS, 3D assets for a pharmacy OSCE simulation, and short films with Pillars Production.</p>
     <div class="cta-row">
-      <a class="btn btn-amber" href="#work">View My Work <span aria-hidden="true">→</span></a>
-      <a class="btn btn-ghost" href="assets/Arjuna-Putra-Yandi-CV.pdf" download>Download CV <span aria-hidden="true">→</span></a>
-      <a class="btn btn-ghost" href="#contact">Contact Me <span aria-hidden="true">→</span></a>
+      <a class="btn btn-primary" href="#projects">View projects</a>
+      <a class="btn btn-outline" href="assets/Arjuna-Putra-Yandi-CV.pdf" download>Download CV</a>
+      <a class="btn btn-outline" href="#contact">Contact</a>
     </div>
   </div>
-  <figure class="exhibit reveal" aria-labelledby="exhibit-title">
-    <figcaption class="eyebrow" id="exhibit-title">Exhibit 01 — Interactive 3D</figcaption>
-    <div class="stage" id="stage">
-      <div class="poster" id="poster" aria-hidden="true"><span>A</span><span class="amber">P</span><span class="rust">Y</span><i></i></div>
-      <canvas id="sculpture" tabindex="0" role="img" aria-label="APY Gate Sculpture. Drag horizontally or use left and right arrow keys to rotate."></canvas>
-    </div>
-    <p class="exhibit-name">APY Gate Sculpture — drag to rotate · scroll moves camera</p>
-    <p class="exhibit-note" id="glNote">Interactive WebGL sculpture. Drag horizontally, use arrow keys, or reset the view.</p>
-    <div class="exhibit-tools">
-      <span class="mono" id="timecode">00:00:00:00</span>
-      <button class="text-btn" id="resetView" type="button">Reset view</button>
-    </div>
-  </figure>
-  <p class="scroll-cue mono">Scroll — Selected works ↓</p>
+  <aside class="fact-panel" aria-label="Profile summary">
+    <p class="fact-name">APY</p>
+    <p class="fact-sub">Jakarta Global University</p>
+    <dl>
+      <div><dt>Studying</dt><dd>Informatics, 2023–2027</dd></div>
+      <div><dt>Focus</dt><dd>Web · Usability · 3D · Film</dd></div>
+      <div><dt>Open to</dt><dd>Internships and freelance</dd></div>
+    </dl>
+  </aside>
 </section>
 
-<section class="proof" aria-label="Selected proof">
-  <div><p class="eyebrow">IT Intern</p><strong>PT Aerofood ACS · 2025</strong></div>
-  <div><p class="eyebrow">Founder and CEO</p><strong>Pillars Production</strong></div>
-  <div><p class="eyebrow">3D Assets</p><strong>OSCE Farma simulation</strong></div>
-  <div><p class="eyebrow">National Awards</p><strong>Short film · 2025–2026</strong></div>
+<section class="section wrap" id="projects" aria-labelledby="projects-title">
+  <p class="section-index"><span>01</span></p>
+  <h2 id="projects-title">Selected Projects</h2>
+  <p class="section-note">Five projects across web development, usability, 3D and film. Open any project for detail.</p>
+  <div class="projects">
+    <article class="project">
+      <img src="assets/img/zoom-booking.webp" alt="Illustrative booking interface crop for the Zoom Booking system" width="840" height="640">
+      <div class="project-copy">
+        <p class="eyebrow">Web Application · 2025</p>
+        <h3>Zoom Booking</h3>
+        <p class="project-role">Designed and built as IT intern, PT Aerofood ACS</p>
+        <p>Meeting-room and Zoom/Breakout booking with schedule-conflict checks, admin panel and history. Now the object of my usability thesis.</p>
+        <p class="tools">JavaScript · Web app · Black-box testing</p>
+        <button class="detail-btn work-open" data-project="zoom">View detail <span aria-hidden="true">→</span></button>
+      </div>
+    </article>
+    <article class="project">
+      <img src="assets/img/osce-farma.webp" alt="3D preview of an OSCE pharmacy dispensing and counselling station room" width="1200" height="675">
+      <div class="project-copy">
+        <p class="eyebrow">3D Design · 2026 — Now</p>
+        <h3>OSCE Farma 3D</h3>
+        <p class="project-role">UI team — 3D assets and rooms</p>
+        <p>GLB assets and station rooms for a pharmacy OSCE simulation, built for precision, readable materials and low-poly performance.</p>
+        <p class="tools">Blender · GLB/glTF · Precision QA</p>
+        <button class="detail-btn work-open" data-project="osce">View detail <span aria-hidden="true">→</span></button>
+      </div>
+    </article>
+    <article class="project">
+      <div class="diagram" aria-hidden="true"><strong>Heuristic checklist</strong><span>Visibility of system status</span><span>Error prevention</span><span>Recognition over recall</span><span>Findings prioritised</span></div>
+      <div class="project-copy">
+        <p class="eyebrow">UI/UX Design · 2026</p>
+        <h3>Edlink Heuristic Evaluation</h3>
+        <p class="project-role">Team coursework — evaluator</p>
+        <p>Heuristic evaluation of a Figma learning-app prototype, with usability findings prioritised for redesign.</p>
+        <p class="tools">Figma · Heuristic evaluation · Prototyping</p>
+        <button class="detail-btn work-open" data-project="edlink">View detail <span aria-hidden="true">→</span></button>
+      </div>
+    </article>
+    <article class="project">
+      <img src="assets/img/pillars-jejak.webp" alt="Poster for JEJAK, a film by Pillars Production" width="1200" height="493">
+      <div class="project-copy">
+        <p class="eyebrow">Short Movie · 2025 — Now</p>
+        <h3>Pillars Production Films</h3>
+        <p class="project-role">Founder and CEO</p>
+        <p>Six short movies including Sentuhan Terakhir and Akses Tak Terbatas. Production leadership across creative, schedule and delivery.</p>
+        <p class="tools">Direction of production · Video editing</p>
+        <button class="detail-btn work-open" data-project="pillars">View detail <span aria-hidden="true">→</span></button>
+      </div>
+    </article>
+    <article class="project">
+      <div class="diagram" aria-hidden="true"><strong>Proposal index</strong><span>Business plan</span><span>Initial stage — shortlisted</span><span>Motion presentation</span></div>
+      <div class="project-copy">
+        <p class="eyebrow">Business / Motion · 2025</p>
+        <h3>Amerop Business Academy</h3>
+        <p class="project-role">Proposal shortlisted</p>
+        <p>Business proposal passed the initial stage at Amerop Business Academy; presented with motion-graphic material.</p>
+        <p class="tools">Business plan · Motion graphics</p>
+        <button class="detail-btn work-open" data-project="amerop">View detail <span aria-hidden="true">→</span></button>
+      </div>
+    </article>
+  </div>
+  <p class="archive">More films: Restart · Bukan Candaan · Normalize? · Satu Ketikan · Jika Ini Ramadhan Terakhirku.</p>
 </section>
 
-<section class="section" id="about" aria-labelledby="about-title">
-  <p class="eyebrow">01 — About</p>
-  <h2 id="about-title">One person,<br>three production floors.</h2>
+<section class="section wrap" id="about" aria-labelledby="about-title">
+  <p class="section-index"><span>02</span></p>
+  <h2 id="about-title">About</h2>
   <div class="about-grid">
-    <div class="monogram-panel" role="img" aria-label="APY monogram panel for Arjuna Putra Yandi">
-      <span class="mono-panel">APY</span><i></i>
-      <p class="mono">Arjuna Putra Yandi — Jakarta Global University</p>
-    </div>
     <div class="about-copy">
       <p>I am a seventh-semester Informatics student at Jakarta Global University. My strongest work sits where a system meets its user: building a meeting and Zoom booking application during my IT internship, then turning that same system into a usability and user-experience thesis.</p>
       <p>Outside the browser I model 3D rooms and assets for a pharmacy OSCE simulation, and I lead Pillars Production, a short-film production house. Leading a student arts and sports association and serving in HIMATIF taught me the unglamorous part of creative work: schedules, people, and finishing.</p>
-      <dl class="facts">
-        <div><dt>Based in</dt><dd>Depok, Indonesia</dd></div>
-        <div><dt>Studying</dt><dd>Informatics, 2023–2027</dd></div>
-        <div><dt>Focus</dt><dd>Web · Usability · 3D · Film</dd></div>
-      </dl>
     </div>
+    <dl class="facts">
+      <div><dt>Based in</dt><dd>Depok, Indonesia</dd></div>
+      <div><dt>Studying</dt><dd>Informatics, 2023–2027</dd></div>
+      <div><dt>Focus</dt><dd>Web · Usability · 3D · Film</dd></div>
+      <div><dt>Open to</dt><dd>Internships and freelance</dd></div>
+    </dl>
   </div>
 </section>
 
-<section class="section" id="experience" aria-labelledby="exp-title">
-  <p class="eyebrow">02 — Experience</p>
-  <h2 id="exp-title">Experience, credited properly.</h2>
+<section class="section wrap" id="experience" aria-labelledby="exp-title">
+  <p class="section-index"><span>03</span></p>
+  <h2 id="exp-title">Experience</h2>
   <ol class="exp-list">
-    <li><span class="mono">2025 — Present</span><div><h3>Founder and CEO</h3><p class="org">Pillars Production · Depok</p></div><p>Lead a short-film production house with four co-founders. Six short movies listed on the studio site, including award-winning Sentuhan Terakhir and Akses Tak Terbatas.</p></li>
-    <li><span class="mono">Sep — Nov 2025</span><div><h3>IT Intern — Web Developer and IT Support</h3><p class="org">PT Aerofood ACS (Garuda Indonesia Group)</p></div><p>Designed and built Zoom Booking for meeting rooms and Zoom/Breakout Rooms: conflict checks, booking list, admin panel, history. Black-box tested for internal use. Daily IT support across devices, VPN, printers and LAN. Assessed very good in Web Developer and Supporting.</p></li>
-    <li><span class="mono">2024 — 2025</span><div><h3>Chairperson (Ketua Umum)</h3><p class="org">UKM Art and Sport Association, Jakarta Global University</p></div><p>Led the student arts and sports association for one full term, coordinating programmes and member activities.</p></li>
-    <li><span class="mono">2023 — 2024</span><div><h3>Information and Communication Dept. Member</h3><p class="org">HIMATIF, Jakarta Global University</p></div><p>Contributed to information and communication work for the Informatics student association.</p></li>
-    <li><span class="mono">Sep 2024</span><div><h3>Committee Member</h3><p class="org">PBAK 2024, Jakarta Global University</p></div><p>Volunteering — new-student orientation committee.</p></li>
+    <li><span class="exp-date">2025 — Present</span><div><h3>Founder and CEO</h3><p class="org">Pillars Production · Depok</p><p>Lead a short-film production house with four co-founders. Six short movies listed on the studio site, including award-winning Sentuhan Terakhir and Akses Tak Terbatas.</p></div></li>
+    <li><span class="exp-date">Sep — Nov 2025</span><div><h3>IT Intern — Web Developer and IT Support</h3><p class="org">PT Aerofood ACS (Garuda Indonesia Group)</p><p>Designed and built Zoom Booking for meeting rooms and Zoom/Breakout Rooms: conflict checks, booking list, admin panel, history. Black-box tested for internal use. Daily IT support across devices, VPN, printers and LAN. Assessed very good in Web Developer and Supporting.</p></div></li>
+    <li><span class="exp-date">2024 — 2025</span><div><h3>Chairperson (Ketua Umum)</h3><p class="org">UKM Art and Sport Association, Jakarta Global University</p><p>Led the student arts and sports association for one full term, coordinating programmes and member activities.</p></div></li>
+    <li><span class="exp-date">2023 — 2024</span><div><h3>Information and Communication Dept. Member</h3><p class="org">HIMATIF, Jakarta Global University</p><p>Contributed to information and communication work for the Informatics student association.</p></div></li>
+    <li><span class="exp-date">Sep 2024</span><div><h3>Committee Member</h3><p class="org">PBAK 2024, Jakarta Global University</p><p>Volunteering — new-student orientation committee.</p></div></li>
   </ol>
 </section>
 
-<section class="section" id="work" aria-labelledby="work-title">
-  <p class="eyebrow">03 — Selected Works</p>
-  <div class="section-head"><h2 id="work-title">Selected works,<br>indexed like shots.</h2><p>Role, year and proof before the click. Team work is credited as team work.</p></div>
-  <div class="works">
-    <article class="work">
-      <span class="mono idx">01</span>
-      <img src="assets/img/zoom-booking.webp" alt="Illustrative booking interface crop for the Zoom Booking system" width="840" height="640">
-      <div><p class="eyebrow">Web Application · 2025</p><h3><button class="work-open" data-project="zoom">Zoom Booking</button></h3><p class="role">Designed and built as IT intern</p><p>Meeting-room and Zoom/Breakout booking with schedule-conflict checks, admin panel and history. Now the object of a usability thesis.</p><p class="tools mono">JavaScript · Web app · Black-box testing</p></div>
-      <span class="arrow" aria-hidden="true">→</span>
-    </article>
-    <article class="work">
-      <span class="mono idx">02</span>
-      <img src="assets/img/osce-farma.webp" alt="3D preview of an OSCE pharmacy dispensing and counselling station room" width="1200" height="675">
-      <div><p class="eyebrow">3D Design · 2026 — Now</p><h3><button class="work-open" data-project="osce">OSCE Farma 3D</button></h3><p class="role">UI team — 3D assets and rooms</p><p>GLB assets and station rooms for a pharmacy OSCE simulation, built for precision, readable materials and low-poly performance.</p><p class="tools mono">Blender · GLB/glTF · Precision QA</p></div>
-      <span class="arrow" aria-hidden="true">→</span>
-    </article>
-    <article class="work">
-      <span class="mono idx">03</span>
-      <div class="diagram" aria-hidden="true"><strong>Heuristic checklist</strong><span>Visibility of system status</span><span>Error prevention</span><span>Recognition over recall</span><span>Findings prioritised</span></div>
-      <div><p class="eyebrow">UI/UX Design · 2026</p><h3><button class="work-open" data-project="edlink">Edlink Heuristic Evaluation</button></h3><p class="role">Team coursework — evaluator</p><p>Heuristic evaluation of a Figma learning-app prototype, with usability findings prioritised for redesign.</p><p class="tools mono">Figma · Heuristic evaluation · Prototyping</p></div>
-      <span class="arrow" aria-hidden="true">→</span>
-    </article>
-    <article class="work">
-      <span class="mono idx">04</span>
-      <img src="assets/img/pillars-jejak.webp" alt="Poster for JEJAK, a film by Pillars Production" width="1200" height="493">
-      <div><p class="eyebrow">Short Movie · 2025 — Now</p><h3><button class="work-open" data-project="pillars">Pillars Production Films</button></h3><p class="role">Founder and CEO</p><p>Six short movies including Sentuhan Terakhir and Akses Tak Terbatas. Production leadership across creative, schedule and delivery.</p><p class="tools mono">Direction of production · Video editing</p></div>
-      <span class="arrow" aria-hidden="true">→</span>
-    </article>
-    <article class="work">
-      <span class="mono idx">05</span>
-      <div class="diagram" aria-hidden="true"><strong>Proposal index</strong><span>Business plan</span><span>Initial stage — shortlisted</span><span>Motion presentation</span></div>
-      <div><p class="eyebrow">Business / Motion · 2025</p><h3><button class="work-open" data-project="amerop">Amerop Business Academy</button></h3><p class="role">Proposal shortlisted</p><p>Business proposal passed the initial stage at Amerop Business Academy; presented with motion-graphic material.</p><p class="tools mono">Business plan · Motion graphics</p></div>
-      <span class="arrow" aria-hidden="true">→</span>
-    </article>
-  </div>
-  <p class="archive">Archive: Restart · Bukan Candaan · Normalize? · Satu Ketikan · Jika Ini Ramadhan Terakhirku — full filmography on the Pillars Production site.</p>
-</section>
-
-<section class="section" id="skills" aria-labelledby="skills-title">
-  <p class="eyebrow">04 — Skills and Tools</p>
-  <h2 id="skills-title">Skills, shown with their evidence.</h2>
-  <p class="section-note">No percentage bars. Each group names where the skill was used.</p>
+<section class="section wrap" id="skills" aria-labelledby="skills-title">
+  <p class="section-index"><span>04</span></p>
+  <h2 id="skills-title">Skills &amp; Tools</h2>
   <div class="skills">
-    <article><span class="mono">01</span><h3>Web Development</h3><p class="skill-line">JavaScript · HTML · CSS · Python</p><p>Zoom Booking, portfolio site, Dicoding Python.</p></article>
-    <article><span class="mono">02</span><h3>Usability and UX</h3><p class="skill-line">Usability testing · Heuristic evaluation · Figma · Prototyping</p><p>Thesis instruments SUS/UEQ, Edlink evaluation.</p></article>
-    <article><span class="mono">03</span><h3>3D and Visual</h3><p class="skill-line">3D modeling · Blender · GLB/glTF · Data visualization</p><p>OSCE Farma assets, Dicoding data visualization.</p></article>
-    <article><span class="mono">04</span><h3>Film and Production</h3><p class="skill-line">Video editing · Production leadership · Motion graphics</p><p>Pillars Production, award-winning shorts.</p></article>
-    <article><span class="mono">05</span><h3>IT Support</h3><p class="skill-line">Troubleshooting · VPN and printer setup · LAN · Inventory</p><p>Aerofood IT internship.</p></article>
-    <article><span class="mono">06</span><h3>Leadership</h3><p class="skill-line">Organisation leadership · Committee work</p><p>ASA chairperson, HIMATIF, PBAK.</p></article>
+    <div class="skill-row"><h3>Web Development</h3><p class="skill-line">JavaScript · HTML · CSS · Python</p><p class="skill-proof">Zoom Booking, portfolio site, Dicoding Python.</p></div>
+    <div class="skill-row"><h3>Usability and UX</h3><p class="skill-line">Usability testing · Heuristic evaluation · Figma · Prototyping</p><p class="skill-proof">Thesis instruments SUS/UEQ, Edlink evaluation.</p></div>
+    <div class="skill-row"><h3>3D and Visual</h3><p class="skill-line">3D modeling · Blender · GLB/glTF · Data visualization</p><p class="skill-proof">OSCE Farma assets, Dicoding data visualization.</p></div>
+    <div class="skill-row"><h3>Film and Production</h3><p class="skill-line">Video editing · Production leadership · Motion graphics</p><p class="skill-proof">Pillars Production, award-winning shorts.</p></div>
+    <div class="skill-row"><h3>IT Support</h3><p class="skill-line">Troubleshooting · VPN and printer setup · LAN · Inventory</p><p class="skill-proof">Aerofood IT internship.</p></div>
+    <div class="skill-row"><h3>Leadership</h3><p class="skill-line">Organisation leadership · Committee work</p><p class="skill-proof">ASA chairperson, HIMATIF, PBAK.</p></div>
   </div>
 </section>
 
-<section class="section" id="achievements" aria-labelledby="ach-title">
-  <p class="eyebrow">05 — Achievements and Certifications</p>
-  <h2 id="ach-title">Proof, kept on record.</h2>
+<section class="section wrap" id="achievements" aria-labelledby="ach-title">
+  <p class="section-index"><span>05</span></p>
+  <h2 id="ach-title">Achievements &amp; Certifications</h2>
   <div class="proof-grid">
     <div>
       <h3 class="proof-head">Honors and Awards — 7</h3>
@@ -172,66 +180,53 @@
     <div>
       <h3 class="proof-head">Licenses and Certifications — 5</h3>
       <div class="certs">
-        <button class="cert" data-cert="Memulai Pemrograman dengan Python — Dicoding Indonesia, valid to November 2027."><strong>Memulai Pemrograman dengan Python</strong><span>Dicoding Indonesia · valid to Nov 2027</span><i aria-hidden="true">→</i></button>
-        <button class="cert" data-cert="Belajar Dasar Visualisasi Data — Dicoding Indonesia, valid to November 2027."><strong>Belajar Dasar Visualisasi Data</strong><span>Dicoding Indonesia · valid to Nov 2027</span><i aria-hidden="true">→</i></button>
-        <button class="cert" data-cert="Logic Test Participation, Samsung Innovation Campus Batch 6 — Hacktiv8 Indonesia, December 2024. Participation record, not a professional certification."><strong>Logic Test Participation — SIC Batch 6</strong><span>Hacktiv8 Indonesia · Dec 2024</span><i aria-hidden="true">→</i></button>
-        <button class="cert" data-cert="Amerop Business Plan Competition — PPIDK AMEROP, June 2025."><strong>Amerop Business Plan Competition</strong><span>PPIDK AMEROP · Jun 2025</span><i aria-hidden="true">→</i></button>
-        <button class="cert" data-cert="Student Leadership Seminar — Jakarta Global University."><strong>Student Leadership Seminar</strong><span>Jakarta Global University</span><i aria-hidden="true">→</i></button>
+        <button class="cert" data-cert="Memulai Pemrograman dengan Python — Dicoding Indonesia, valid to November 2027."><span><strong>Memulai Pemrograman dengan Python</strong><small>Dicoding Indonesia · valid to Nov 2027</small></span><i aria-hidden="true">→</i></button>
+        <button class="cert" data-cert="Belajar Dasar Visualisasi Data — Dicoding Indonesia, valid to November 2027."><span><strong>Belajar Dasar Visualisasi Data</strong><small>Dicoding Indonesia · valid to Nov 2027</small></span><i aria-hidden="true">→</i></button>
+        <button class="cert" data-cert="Logic Test Participation, Samsung Innovation Campus Batch 6 — Hacktiv8 Indonesia, December 2024. Participation record, not a professional certification."><span><strong>Logic Test Participation — SIC Batch 6</strong><small>Hacktiv8 Indonesia · Dec 2024</small></span><i aria-hidden="true">→</i></button>
+        <button class="cert" data-cert="Amerop Business Plan Competition — PPIDK AMEROP, June 2025."><span><strong>Amerop Business Plan Competition</strong><small>PPIDK AMEROP · Jun 2025</small></span><i aria-hidden="true">→</i></button>
+        <button class="cert" data-cert="Student Leadership Seminar — Jakarta Global University."><span><strong>Student Leadership Seminar</strong><small>Jakarta Global University</small></span><i aria-hidden="true">→</i></button>
       </div>
-      <p class="cert-note">Certificate detail opens a safe summary — signatures, QR codes and personal numbers are never shown.</p>
     </div>
   </div>
 </section>
 
-<section class="storyboard" aria-labelledby="gate-title">
-  <p class="eyebrow">The Exhibit — Interaction storyboard</p>
-  <h2 id="gate-title">APY Gate Sculpture</h2>
-  <div class="boards">
-    <article><span class="board-apy">APY</span><i></i><h3 class="mono">01 — Rest</h3><p>Poster frame, front credit angle. Name and CTA already readable without WebGL.</p></article>
-    <article><span class="board-apy">APY</span><i></i><h3 class="mono">02 — Drag / Touch</h3><p>Rotate within limits. Amber playhead edge catches light; label stays in the DOM.</p></article>
-    <article><span class="board-apy">APY</span><i></i><h3 class="mono">03 — Scroll</h3><p>Camera eases to a side profile as Selected Works enters; timecode advances.</p></article>
-    <article><span class="board-apy">APY</span><i></i><h3 class="mono">04 — Fallback</h3><p>No WebGL or reduced motion: static poster, same information, zero layout shift.</p></article>
-  </div>
-</section>
-
-<section class="section contact" id="contact" aria-labelledby="contact-title">
-  <p class="eyebrow">06 — Contact</p>
-  <div class="contact-grid">
-    <div>
-      <h2 id="contact-title">Have a role, a project,<br>or a film to make?</h2>
-      <div class="cta-row">
-        <a class="btn btn-amber" href="https://www.linkedin.com/in/arjuna-putra-yandi-38a85b375/" target="_blank" rel="noopener">Message on LinkedIn <span aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="assets/Arjuna-Putra-Yandi-CV.pdf" download>Download CV <span aria-hidden="true">→</span></a>
-      </div>
+<section class="contact-band" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <p class="section-index light"><span>06</span></p>
+    <h2 id="contact-title">Contact</h2>
+    <p class="contact-lede">Have a role, a project, or a film to make? The fastest way to reach me is LinkedIn.</p>
+    <div class="cta-row">
+      <a class="btn btn-light" href="https://www.linkedin.com/in/arjuna-putra-yandi-38a85b375/" target="_blank" rel="noopener">Message on LinkedIn</a>
+      <a class="btn btn-outline-light" href="assets/Arjuna-Putra-Yandi-CV.pdf" download>Download CV</a>
     </div>
     <ul class="contact-links">
-      <li><span class="mono">LinkedIn</span><a href="https://www.linkedin.com/in/arjuna-putra-yandi-38a85b375/" target="_blank" rel="noopener">in/arjuna-putra-yandi-38a85b375 <span aria-hidden="true">→</span></a></li>
-      <li><span class="mono">GitHub</span><a href="https://github.com/juna12567" target="_blank" rel="noopener">github.com/juna12567 <span aria-hidden="true">→</span></a></li>
-      <li><span class="mono">Instagram</span><a href="https://www.instagram.com/junavyy/" target="_blank" rel="noopener">@junavyy <span aria-hidden="true">→</span></a></li>
-      <li><span class="mono">Pillars</span><a href="https://www.instagram.com/pillars.production/" target="_blank" rel="noopener">@pillars.production <span aria-hidden="true">→</span></a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/arjuna-putra-yandi-38a85b375/" target="_blank" rel="noopener">in/arjuna-putra-yandi-38a85b375 <span aria-hidden="true">→</span></a></li>
+      <li><span>GitHub</span><a href="https://github.com/juna12567" target="_blank" rel="noopener">github.com/juna12567 <span aria-hidden="true">→</span></a></li>
+      <li><span>Instagram</span><a href="https://www.instagram.com/junavyy/" target="_blank" rel="noopener">@junavyy <span aria-hidden="true">→</span></a></li>
+      <li><span>Pillars</span><a href="https://www.instagram.com/pillars.production/" target="_blank" rel="noopener">@pillars.production <span aria-hidden="true">→</span></a></li>
     </ul>
   </div>
 </section>
 </main>
 
-<footer>
-  <a class="brand" href="#top">APY<sup>®</sup></a>
-  <p>© 2026 Arjuna Putra Yandi · Depok, Indonesia</p>
-  <p class="mono">Web · Usability · 3D · Film</p>
-  <a href="#top">Back to top ↑</a>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 Arjuna Putra Yandi · Depok, Indonesia</p>
+    <p>Web · Usability · 3D · Film</p>
+    <a href="#top">Back to top ↑</a>
+  </div>
 </footer>
 
 <dialog id="detailDialog" aria-labelledby="detailTitle">
   <button class="dialog-close" id="dialogClose" aria-label="Close detail">Close ×</button>
   <p class="eyebrow" id="detailMeta"></p>
   <h2 id="detailTitle"></h2>
-  <p class="role" id="detailRole"></p>
+  <p class="project-role" id="detailRole"></p>
   <div id="detailBody"></div>
-  <p class="tools mono" id="detailTools"></p>
+  <p class="tools" id="detailTools"></p>
   <p id="detailLinks"></p>
 </dialog>
 
-<script src="assets/sculpture.js" defer></script>
 <script src="assets/main.js" defer></script>
 </body>
 </html>
